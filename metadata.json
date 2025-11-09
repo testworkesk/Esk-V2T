@@ -1,0 +1,7 @@
+{
+  "name": "Esskay-Voice-2-Template-Model",
+  "description": "An intelligent application that transcribes conversational audio input, extracts key information, and automatically fills it into a predefined form template. Users can review, edit, and print the final document to PDF.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
